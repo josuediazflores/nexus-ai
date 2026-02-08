@@ -38,7 +38,7 @@ Flutter for the app; [RunAnywhere](https://github.com/RunanywhereAI/runanywhere-
 **Prerequisites:** Flutter SDK, Xcode (for iOS), and a device or simulator.
 
 ```bash
-git clone https://github.com/jdiaz6-scu/nexus-ai.git
+git clone https://github.com/josuediazflores/nexus-ai.git
 cd nexus-ai
 flutter pub get
 flutter run
